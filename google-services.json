@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "320244817067",
+    "project_id": "desi-grocery-brampton",
+    "storage_bucket": "desi-grocery-brampton.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320244817067:android:8fd96adf5c7e8b5ae9ebee",
+        "android_client_info": {
+          "package_name": "com.desigrocer.brampton"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrR6CGpJLfHD1Mcyyp1DGbTsXrdwdTXrA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
